@@ -1,0 +1,7 @@
+[plugin]
+name = "sitemap"
+version = "0.1.0"
+description = "Generates sitemap.xml for search engines"
+author = "Eduardo Stuart"
+
+[config]
